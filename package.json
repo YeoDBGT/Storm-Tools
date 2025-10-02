@@ -2,7 +2,7 @@
   "name": "stormtools-client",
   "version": "0.1.0",
   "private": false,
-  "homepage": "https://yeodbgt.github.io/stormtools",
+  "homepage": "https://yeodbgt.github.io/Storm-Tools",
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
