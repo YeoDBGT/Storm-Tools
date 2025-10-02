@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Storm-Tools/static/css/main.a82a6aac.css",
-    "main.js": "/Storm-Tools/static/js/main.b6207477.js",
+    "main.css": "/Storm-Tools/static/css/main.35b1fbf8.css",
+    "main.js": "/Storm-Tools/static/js/main.e0c0d1f0.js",
     "static/js/453.424f45b8.chunk.js": "/Storm-Tools/static/js/453.424f45b8.chunk.js",
     "static/media/background.png": "/Storm-Tools/static/media/background.cb4dfb530c8cdd0091f1.png",
     "static/media/backgroundcontainer.png": "/Storm-Tools/static/media/backgroundcontainer.dde6a1574844ba768c92.png",
@@ -10,12 +10,12 @@
     "static/media/akback.png": "/Storm-Tools/static/media/akback.4c01c642af30b4deface.png",
     "static/media/cross.png": "/Storm-Tools/static/media/cross.d729d6cf3284aa032720.png",
     "index.html": "/Storm-Tools/index.html",
-    "main.a82a6aac.css.map": "/Storm-Tools/static/css/main.a82a6aac.css.map",
-    "main.b6207477.js.map": "/Storm-Tools/static/js/main.b6207477.js.map",
+    "main.35b1fbf8.css.map": "/Storm-Tools/static/css/main.35b1fbf8.css.map",
+    "main.e0c0d1f0.js.map": "/Storm-Tools/static/js/main.e0c0d1f0.js.map",
     "453.424f45b8.chunk.js.map": "/Storm-Tools/static/js/453.424f45b8.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a82a6aac.css",
-    "static/js/main.b6207477.js"
+    "static/css/main.35b1fbf8.css",
+    "static/js/main.e0c0d1f0.js"
   ]
 }

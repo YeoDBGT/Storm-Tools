@@ -19,7 +19,8 @@
   -ms-overflow-style: none; /* Masquer la barre de défilement pour Internet Explorer et Edge Legacy */
 }
 
-body, html {
+body,
+html {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -80,4 +81,58 @@ body, html {
     width: 150px; /* Réduit encore la taille du logo pour les mobiles */
     bottom: -50px; /* Ajuste la position du logo pour les mobiles */
   }
+}
+
+/* Warning Banner Styles */
+.warning-banner {
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 0px; /* Banderole en haut de page */
+  font-family: Arial, sans-serif;
+  font-size: 150px;
+  font-weight: bold;
+  border-bottom: 2px solid #ff0000;
+  position: relative;
+  z-index: 1001; /* Au-dessus du header (z-index: 1000) */
+}
+
+.warning-banner p {
+  margin: 0;
+  padding: 0 20px;
+}
+
+/* Responsive pour la banderole d'avertissement */
+@media (max-width: 768px) {
+  .warning-banner {
+    margin-top: 0px; /* Banderole en haut de page */
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .warning-banner {
+    margin-top: 0px; /* Banderole en haut de page */
+    font-size: 50px;
+    padding: 8px 0;
+  }
+
+  .warning-banner p {
+    padding: 0 10px;
+  }
+}
+
+/* Styles pour le lien dans la banderole d'avertissement */
+.warning-link {
+  color: #ff6b6b;
+  text-decoration: underline;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.warning-link:hover {
+  color: #ff0000;
+  text-decoration: none;
 }
