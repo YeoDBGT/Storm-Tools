@@ -9,7 +9,7 @@
 .grid-container {
   margin-bottom: 20px;
   margin-right: 40px; /* Pour séparer visuellement les différentes grilles */
-  background-image: url('/public/asset/backgroundcontainer.png');
+  background-image: url("../../public/asset/backgroundcontainer.png");
   background-size: cover; /* Adapte l'image pour couvrir toute la surface */
   background-repeat: no-repeat; /* Évite la répétition de l'image */
   width: auto; /* Assure que la largeur du conteneur reste automatique */
@@ -17,7 +17,10 @@
 
 .character-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* Trois colonnes avec une largeur égale */
+  grid-template-columns: repeat(
+    3,
+    1fr
+  ); /* Trois colonnes avec une largeur égale */
   gap: 4px; /* Espacement entre les cartes */
   margin-right: 12px;
   margin-bottom: 12px;
@@ -67,7 +70,7 @@
 
 /* Style pour .CHGridAll avec animation de fond */
 .CHGridAll {
-  background-image: url('/public/background.png');
+  background-image: url("../../public/background.png");
   background-repeat: repeat; /* Répète l'image de fond */
   background-size: 2000px; /* Ajuste la taille de l'image de fond pour couvrir toute la zone */
   animation: moveBackgroundForward 10s linear infinite alternate; /* Animation de 10 secondes */

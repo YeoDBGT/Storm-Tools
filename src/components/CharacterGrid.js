@@ -99,7 +99,7 @@ const CharacterGrid = () => {
                 }}
               >
                 <img
-                  src={`/asset/characters/${character.id}.png`}
+                  src={`${process.env.PUBLIC_URL}/asset/characters/${character.id}.png`}
                   alt={character.name}
                 />
               </div>

@@ -57,7 +57,7 @@ const Modal = ({ character, onClose }) => {
         <div className="character-tools-container">
           <div className="character">
             <img
-              src={`/asset/characters/${character.id}.png`}
+              src={`${process.env.PUBLIC_URL}/asset/characters/${character.id}.png`}
               alt={character.name}
               className="character-image"
             />
@@ -71,7 +71,9 @@ const Modal = ({ character, onClose }) => {
                 }`}
               >
                 <img
-                  src={`/asset/ninjatools/${character[`tool${i}_id`]}.png`}
+                  src={`${process.env.PUBLIC_URL}/asset/ninjatools/${
+                    character[`tool${i}_id`]
+                  }.png`}
                   alt={character[`tool${i}_name`]}
                 />
                 <div className="tool-tip">
@@ -108,7 +110,9 @@ const Modal = ({ character, onClose }) => {
                     }`}
                   >
                     <img
-                      src={`/asset/ninjatools/${character[`tool${i}_id`]}.png`}
+                      src={`${process.env.PUBLIC_URL}/asset/ninjatools/${
+                        character[`tool${i}_id`]
+                      }.png`}
                       alt={character[`tool${i}_name`]}
                     />
                     <div className="tool-tip">

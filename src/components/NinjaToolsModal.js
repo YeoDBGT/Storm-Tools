@@ -67,7 +67,7 @@ const NinjaToolsModal = () => {
                       <td>{tool.id}</td>
                       <td>
                         <img
-                          src={`/asset/ninjatools/${tool.id}.png`}
+                          src={`${process.env.PUBLIC_URL}/asset/ninjatools/${tool.id}.png`}
                           alt={`Tool ${tool.id}`}
                         />
                       </td>

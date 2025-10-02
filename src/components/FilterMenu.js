@@ -77,7 +77,7 @@ const FilterMenu = ({ toolId, onToolChange, className, placeholder }) => {
       }}
     >
       <img
-        src={`/asset/ninjatools/${value}.png`}
+        src={`${process.env.PUBLIC_URL}/asset/ninjatools/${value}.png`}
         alt={label}
         style={{ width: "50px", height: "50px" }}
       />

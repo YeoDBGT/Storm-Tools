@@ -1,13 +1,13 @@
-import React, { useEffect } from 'react';
-import '../css/HomeBanner.css'; // Assurez-vous que ce fichier CSS est importé
+import React, { useEffect } from "react";
+import "../css/HomeBanner.css"; // Assurez-vous que ce fichier CSS est importé
 
 const createRaindrops = () => {
-  const raindropContainer = document.querySelector('.rain');
+  const raindropContainer = document.querySelector(".rain");
   const numberOfRaindrops = 500; // Augmentez le nombre de gouttes de pluie
 
   for (let i = 0; i < numberOfRaindrops; i++) {
-    const raindrop = document.createElement('div');
-    raindrop.classList.add('raindrop');
+    const raindrop = document.createElement("div");
+    raindrop.classList.add("raindrop");
     raindrop.style.left = `${Math.random() * 100}%`;
     raindrop.style.animationDelay = `${Math.random() * 1}s`; // Délais aléatoires pour les animations
     raindropContainer.appendChild(raindrop);
@@ -15,10 +15,10 @@ const createRaindrops = () => {
 };
 
 const createLightning = () => {
-  const homeBanner = document.querySelector('.home-banner');
+  const homeBanner = document.querySelector(".home-banner");
 
-  const lightning = document.createElement('div');
-  lightning.classList.add('lightning');
+  const lightning = document.createElement("div");
+  lightning.classList.add("lightning");
   lightning.style.left = `${Math.random() * 100}%`;
 
   homeBanner.appendChild(lightning);
@@ -45,7 +45,11 @@ const HomeBanner = () => {
   return (
     <div className="home-banner">
       <div className="character-container">
-        <img src="../naruto_sasuke.png" alt="Naruto and Sasuke" className="character-banner" />
+        <img
+          src={`${process.env.PUBLIC_URL}/naruto_sasuke.png`}
+          alt="Naruto and Sasuke"
+          className="character-banner"
+        />
         <div className="rain"></div>
       </div>
     </div>
