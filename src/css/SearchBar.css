@@ -1,0 +1,23 @@
+#search-container {
+  margin: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#search-bar {
+  padding: 10px;
+  width: 300px; /* Ajustez selon vos besoins */
+  font-size: 16px;
+  text-align: center; /* Centre le texte du placeholder horizontalement */
+  border: 1px solid #000000;
+  border-radius: 4px;
+  background-color: #000000af; /* Rend la barre de recherche noire */
+  color: #ffffff; /* Rend le texte blanc pour une meilleure visibilité */
+}
+
+#search-bar::placeholder {
+  text-align: center; /* Centre le texte du placeholder horizontalement */
+  color: #aaaaaa; /* Ajustez la couleur du placeholder pour un contraste optimal */
+}

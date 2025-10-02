@@ -1,0 +1,118 @@
+.main-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* Espacement entre les différents grid-container */
+}
+
+.grid-container {
+  margin-bottom: 20px;
+  margin-right: 40px; /* Pour séparer visuellement les différentes grilles */
+  background-image: url('/public/asset/backgroundcontainer.png');
+  background-size: cover; /* Adapte l'image pour couvrir toute la surface */
+  background-repeat: no-repeat; /* Évite la répétition de l'image */
+  width: auto; /* Assure que la largeur du conteneur reste automatique */
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Trois colonnes avec une largeur égale */
+  gap: 4px; /* Espacement entre les cartes */
+  margin-right: 12px;
+  margin-bottom: 12px;
+}
+
+.character-item {
+  display: inline-block; /* S'assurer que la div s'ajuste à la taille de son contenu */
+  margin-bottom: -15px;
+  margin-right: -15px; /* Centrer l'élément si nécessaire */
+  text-align: center;
+  transition: transform 0.2s ease-in-out, opacity 0.3s ease, filter 0.3s ease; /* Animation douce sur le transform */
+}
+
+.character-item:hover {
+  transform: scale(1.2); /* Agrandir légèrement le personnage */
+}
+
+.character-item img {
+  display: block;
+  max-width: 100%;
+  width: 60px;
+  height: auto;
+}
+
+.containerdecontainer {
+  margin-top: 20px;
+}
+
+/* Animation pour déplacer le fond en diagonale */
+@keyframes moveBackgroundForward {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100% 100%; /* Déplace le fond sur une plus grande distance pour une animation fluide */
+  }
+}
+
+@keyframes moveBackgroundBackward {
+  0% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0 0; /* Reviens à la position initiale */
+  }
+}
+
+/* Style pour .CHGridAll avec animation de fond */
+.CHGridAll {
+  background-image: url('/public/background.png');
+  background-repeat: repeat; /* Répète l'image de fond */
+  background-size: 2000px; /* Ajuste la taille de l'image de fond pour couvrir toute la zone */
+  animation: moveBackgroundForward 10s linear infinite alternate; /* Animation de 10 secondes */
+}
+
+/* Responsive pour tablettes et mobiles */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column; /* Aligner les grid-container en colonne */
+    align-items: center; /* Centrer les grid-container */
+  }
+
+  .grid-container {
+    margin-right: 0; /* Supprimer la marge droite */
+    width: auto; /* Garder la largeur automatique */
+  }
+
+  .CHGridAll {
+    animation: moveBackgroundForward 50s linear infinite alternate; /* Animation plus lente de 20 secondes */
+  }
+}
+
+.NinjaToolsButton {
+  margin-right: 300px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column; /* Aligner les grid-container en colonne */
+    align-items: center; /* Centrer les grid-container */
+  }
+
+  .grid-container {
+    margin-right: 0; /* Supprimer la marge droite */
+    width: auto; /* Garder la largeur automatique */
+  }
+
+  .CHGridAll {
+    animation: moveBackgroundForward 50s linear infinite alternate; /* Animation plus lente de 20 secondes */
+  }
+
+  /* Responsive styling for .NinjaToolsButton */
+  .NinjaToolsButton {
+    margin-right: 0; /* Supprimer la marge droite */
+    margin-bottom: 0; /* Supprimer la marge du bas */
+  }
+}

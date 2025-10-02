@@ -1,0 +1,78 @@
+/* Styles pour le bouton d'ouverture */
+.ntm-open-modal-button {
+    padding: 10px 20px;
+    margin: 20px;
+    background-color: #000000af;
+    color: #aaaaaa;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Styles pour l'arrière-plan de la modale */
+  #ntm-modal-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+  }
+  
+  #ntm-modal-background.ntm-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+  /* Styles pour le contenu de la modale */
+  .ntm-modal-content {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 90%;
+    max-height: 80%;
+    overflow-y: auto;
+    transform: scale(0.9);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+  }
+  
+  .ntm-modal-content.ntm-open {
+    transform: scale(1);
+    opacity: 1;
+  }
+  
+  /* Styles pour le bouton de fermeture */
+  .ntm-close-modal-button {
+    margin-bottom: 10px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Styles pour la table */
+  .ntm-tools-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .ntm-tools-table th,
+  .ntm-tools-table td {
+    color: white;
+    padding: 10px;
+    border-bottom: 1px solid white;
+  }
+  
+  .ntm-tools-table img {
+    width: 50px;
+  }

@@ -1,0 +1,83 @@
+/* Masquer la barre de défilement pour les navigateurs WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  display: none; /* Masquer complètement la barre de défilement */
+}
+
+/* Masquer la barre de défilement pour Firefox */
+* {
+  scrollbar-width: none; /* Masquer complètement la barre de défilement */
+  -ms-overflow-style: none; /* Masquer la barre de défilement pour Internet Explorer et Edge Legacy */
+}
+
+/* Optionnel : Appliquer les styles uniquement à .main-container */
+.main-container::-webkit-scrollbar {
+  display: none; /* Masquer complètement la barre de défilement */
+}
+
+.main-container {
+  scrollbar-width: none; /* Masquer complètement la barre de défilement */
+  -ms-overflow-style: none; /* Masquer la barre de défilement pour Internet Explorer et Edge Legacy */
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px; /* Ajustez la hauteur selon vos besoins */
+  background-color: black;
+  z-index: 1000; /* S'assure que le header reste au-dessus des autres contenus */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  position: absolute;
+  width: 300px;
+  bottom: -95px; /* Ajustez cette valeur pour définir combien le logo dépasse */
+  transition: transform 0.3s ease; /* Ajoute une transition douce */
+}
+
+.logo:hover {
+  transform: scale(1.1); /* Agrandit le logo à 110% de sa taille originale */
+}
+
+/* Responsive Styles */
+
+/* Tablettes (max-width: 768px) */
+@media (max-width: 768px) {
+  .header {
+    height: 70px; /* Ajuste la hauteur du header pour les tablettes */
+  }
+
+  .logo {
+    width: 200px; /* Réduit la taille du logo pour les tablettes */
+    bottom: -65px; /* Ajuste la position du logo pour les tablettes */
+  }
+}
+
+/* Mobiles (max-width: 480px) */
+@media (max-width: 480px) {
+  .header {
+    height: 60px; /* Ajuste la hauteur du header pour les mobiles */
+  }
+
+  .logo {
+    width: 150px; /* Réduit encore la taille du logo pour les mobiles */
+    bottom: -50px; /* Ajuste la position du logo pour les mobiles */
+  }
+}

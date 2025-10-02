@@ -1,0 +1,315 @@
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+  opacity: 1;
+  visibility: visible;
+  overflow: hidden; /* To ensure background animation stays within bounds */
+}
+
+.modal.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.modal-content {
+  background: rgba(0, 0, 0, 0.432);
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  width: 80%;
+  max-width: 500px;
+  transition: transform 0.3s ease-in-out;
+  overflow: hidden; /* To ensure background animation stays within bounds */
+}
+
+.modal-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/public/akback.png") repeat;
+  opacity: 0.1; /* Adjust transparency as needed */
+  animation: diagonalMove 20s linear infinite; /* Add the animation */
+  z-index: -1; /* Ensure it is behind the modal content */
+}
+
+@keyframes diagonalMove {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(
+      50px,
+      50px
+    ); /* Adjust the movement distance as needed */
+  }
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+.tools {
+  position: relative;
+  margin-top: 20px;
+  width: 150px;
+  height: 150px;
+  background-image: url("/public/asset/ninjatools/cross.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.tools img {
+  width: 40px;
+  margin: 10px;
+  position: relative;
+}
+
+.tools img[alt="Guard Break"] {
+  width: 63px;
+  height: auto;
+}
+
+.tool-item {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tool-top {
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tool-right {
+  top: 50%;
+  right: 0px;
+  transform: translateY(-50%);
+}
+
+.tool-bottom {
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tool-left {
+  top: 50%;
+  left: 0px;
+  transform: translateY(-50%);
+}
+
+.tool-tip {
+  visibility: hidden;
+  width: 120px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 1;
+}
+
+.tool-tip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.75) transparent transparent transparent;
+}
+
+.tool-item:hover .tool-tip {
+  visibility: visible;
+  opacity: 1;
+}
+
+.character-tools-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.character-image {
+  width: 100px;
+  border: 1px solid white;
+}
+
+@font-face {
+  font-family: "LeviReBrushed";
+  src: url("../../public/LeviReBrushed.ttf") format("truetype");
+}
+
+.character-name {
+  font-family: "LeviReBrushed", sans-serif;
+  font-size: 50px;
+  color: white;
+  -webkit-text-stroke: 0.2px black;
+  margin-bottom: -30px;
+}
+
+.undername {
+  color: white;
+  margin-top: 35px;
+  padding-bottom: 40px;
+  font-size: 15px;
+  font-style: oblique;
+}
+
+.characterFullName {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: -50px;
+}
+
+p {
+  font-size: 10px;
+  font-style: italic;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+  opacity: 1;
+  visibility: visible;
+  /* Remove overflow: hidden; to allow the tooltip to extend beyond the modal */
+}
+
+.modal-content {
+  background: rgba(0, 0, 0, 0.432);
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  width: 80%;
+  max-width: 500px;
+  transition: transform 0.3s ease-in-out;
+  overflow: visible; /* Allow overflow for elements like tooltips */
+}
+
+.tool-tip {
+  visibility: hidden;
+  width: 120px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 1000; /* Ensure it's above other elements */
+}
+
+.tool-item:hover .tool-tip {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .character-name {
+    font-size: 40px;
+  }
+
+  .character-image {
+    width: 80px;
+  }
+
+  .tools {
+    width: 120px;
+    height: 120px;
+  }
+
+  .tools img {
+    width: 30px;
+  }
+
+  .tools img[alt="Guard Break"] {
+    width: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-content {
+    width: 95%;
+    padding: 10px;
+  }
+
+  .character-name {
+    font-size: 30px;
+  }
+
+  .character-image {
+    width: 60px;
+  }
+
+  .tools {
+    width: 100px;
+    height: 100px;
+  }
+
+  .tools img {
+    width: 25px;
+  }
+
+  .tools img[alt="Guard Break"] {
+    width: 40px;
+  }
+}
+
+.special {
+  color: white;
+  margin-top: 20px;
+}
+
+.tools img[src$="19.png"] {
+  margin-top: 20px !important;
+  height: auto;
+}

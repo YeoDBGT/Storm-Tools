@@ -1,0 +1,61 @@
+/* Footer Styles */
+.footer {
+    background-color: #000; /* Black background */
+    color: #fff; /* White text */
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .footer-content {
+    width: 80%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Center align items */
+    flex-wrap: wrap; /* Allow wrapping for small screens */
+    margin-left: -150px;
+  }
+  
+  .footer-donate,
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align items */
+    margin: 20px; /* Add some space around sections */
+  }
+  
+  .footer-donate p,
+  .follow-text {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #fff;
+    text-align: center; /* Center align text */
+  }
+  
+  .donate-button {
+    width: 150px; /* Smaller button */
+  }
+  
+  .footer-logo {
+    width: 100px; /* Adjust the size as needed */
+    height: auto;
+    margin-top: 10px; /* Space between text and logo */
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .footer-content {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .footer-donate,
+    .footer-links {
+      margin: 10px 0; /* Adjust spacing for small screens */
+    }
+  }

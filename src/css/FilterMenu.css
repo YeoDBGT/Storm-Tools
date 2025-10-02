@@ -1,0 +1,134 @@
+.filter-menu {
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filter-menu select {
+  width: 200px;
+  padding: 5px;
+}
+
+.filter-menu img {
+  width: 20px;
+  height: 20px;
+}
+
+.react-select__menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+}
+
+.react-select__option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.react-select__option img {
+  width: 50px;
+  height: 50px;
+}
+
+/* Style pour .SearchAndFilter */
+.SearchAndFilter {
+  height: 250px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.247); /* noir avec 24.7% d'opacité */
+}
+
+#search-container {
+  padding-right: 300px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+
+}
+
+
+
+/* Responsive pour tablettes */
+@media (max-width: 768px) {
+  .SearchAndFilter {
+      flex-direction: column; /* Aligner les éléments en colonne */
+      height: auto; /* Ajuster la hauteur automatiquement */
+  }
+
+  #search-container {
+      padding-right: 0; /* Supprimer le padding droit */
+      margin-bottom: 20px; /* Ajouter une marge en bas pour espacer du reste */
+  }
+
+  .filters {
+      grid-template-columns: 1fr; /* Une seule colonne */
+      grid-template-rows: auto; /* Ajuster les lignes automatiquement */
+      gap: 10px; /* Réduire l'espacement entre les filtres */
+      height: auto; /* Ajuster la hauteur automatiquement */
+  }
+
+  .filtermenu1, .filtermenu2, .filtermenu3, .filtermenu4 {
+      grid-column: auto; /* Réinitialiser les colonnes */
+      grid-row: auto; /* Réinitialiser les lignes */
+      margin: 0; /* Supprimer les marges spécifiques */
+  }
+
+  .filtermenu1 {
+      margin-top: 20px; /* Ajouter une marge en haut si nécessaire */
+  }
+}
+
+/* Responsive pour mobiles */
+@media (max-width: 480px) {
+  .SearchAndFilter {
+      flex-direction: column; /* Aligner les éléments en colonne */
+      height: auto; /* Ajuster la hauteur automatiquement */
+  }
+
+  #search-container {
+      padding-right: 0; /* Supprimer le padding droit */
+      margin-bottom: 20px; /* Ajouter une marge en bas pour espacer du reste */
+  }
+
+  .filters {
+      grid-template-columns: 1fr; /* Une seule colonne */
+      grid-template-rows: auto; /* Ajuster les lignes automatiquement */
+      gap: 10px; /* Réduire l'espacement entre les filtres */
+      height: auto; /* Ajuster la hauteur automatiquement */
+  }
+
+  .filtermenu1, .filtermenu2, .filtermenu3, .filtermenu4 {
+      grid-column: auto; /* Réinitialiser les colonnes */
+      grid-row: auto; /* Réinitialiser les lignes */
+      margin: 0; /* Supprimer les marges spécifiques */
+  }
+
+  .filtermenu1 {
+      order: 1; /* Ordre 1 */
+      margin-top: 20px; /* Ajouter une marge en haut si nécessaire */
+  }
+
+  .filtermenu2 {
+      order: 2; /* Ordre 2 */
+  }
+
+  .filtermenu4 {
+      order: 3; /* Ordre 3 */
+  }
+
+  .filtermenu3 {
+      order: 4; /* Ordre 4 */
+      margin-bottom: 20px; /* Ajouter une marge en bas si nécessaire */
+  }
+}
