@@ -203,6 +203,7 @@ INSERT INTO `characters` (`id`, `name`, `undername`, `tool_1`, `tool_2`, `tool_3
 (159, 'Isshiki Otsutsuki', '', 1, 7, 4, 12),
 (160, 'Kurenai Yuhi', '', 1, 9, 7, 13),
 (161, 'Kawaki', '(Karma Progression)', 1, 8, 2, 12);
+(162, 'Nanashi', '', 1, 8, 2, 12);
 
 -- --------------------------------------------------------
 
